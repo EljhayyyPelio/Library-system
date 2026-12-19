@@ -1,0 +1,31 @@
+<?php
+
+namespace Database\Factories;
+
+use App\Models\Book;
+use Illuminate\Database\Eloquent\Factories\Factory;
+use App\Models\Category;
+
+/**
+ * @extends Factory<Book>
+ */
+class BookFactory extends Factory
+{
+    /**
+     * Define the model's default state.
+     *
+     * @return array<string, mixed>
+     */
+    // database/factories/BookFactory.php - it starts EMPTY
+    public function definition(): array
+    {
+        return [
+            'title'  => fake()->sentence(3),
+            'author' => fake()->name(),
+            'year'   => fake()->numberBetween(1900, 2026),
+            'category_id' => Category::inRandomOrder()->value('id'),
+            // one of the 16 sample covers in public/images/covers
+            'cover' => sprintf('images/covers/cover-%02d.svg', fake()->numberBetween(1, 16)),
+        ];
+    }
+}

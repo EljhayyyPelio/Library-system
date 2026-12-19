@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#475569"/><stop offset="1" stop-color="#1e293b"/></linearGradient>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+<rect width="600" height="800" fill="url(#g)"/>
+<path d="M0 260 Q75 220 150 260 T300 260 T450 260 T600 260" fill="none" stroke="#cbd5e1" stroke-width="5" opacity="0.95"/>
+<path d="M0 306 Q75 266 150 306 T300 306 T450 306 T600 306" fill="none" stroke="#cbd5e1" stroke-width="5" opacity="0.86"/>
+<path d="M0 352 Q75 312 150 352 T300 352 T450 352 T600 352" fill="none" stroke="#cbd5e1" stroke-width="5" opacity="0.77"/>
+<path d="M0 398 Q75 358 150 398 T300 398 T450 398 T600 398" fill="none" stroke="#cbd5e1" stroke-width="5" opacity="0.68"/>
+<path d="M0 444 Q75 404 150 444 T300 444 T450 444 T600 444" fill="none" stroke="#cbd5e1" stroke-width="5" opacity="0.59"/>
+<path d="M0 490 Q75 450 150 490 T300 490 T450 490 T600 490" fill="none" stroke="#cbd5e1" stroke-width="5" opacity="0.50"/>
+<path d="M0 536 Q75 496 150 536 T300 536 T450 536 T600 536" fill="none" stroke="#cbd5e1" stroke-width="5" opacity="0.41"/>
+<path d="M0 582 Q75 542 150 582 T300 582 T450 582 T600 582" fill="none" stroke="#cbd5e1" stroke-width="5" opacity="0.32"/>
+<path d="M0 628 Q75 588 150 628 T300 628 T450 628 T600 628" fill="none" stroke="#cbd5e1" stroke-width="5" opacity="0.23"/>
+<rect x="60" y="640" width="480" height="10" rx="5" fill="#f8fafc" opacity=".9"/>
+<rect x="60" y="672" width="300" height="10" rx="5" fill="#f8fafc" opacity=".55"/>
+<rect x="60" y="704" width="180" height="10" rx="5" fill="#f8fafc" opacity=".35"/>
+<rect width="34" height="800" fill="url(#s)"/><rect x="30" width="3" height="800" fill="#fff" opacity=".18"/>
+</svg>
