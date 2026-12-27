@@ -1,4 +1,4 @@
-/* Library System - custom theme layered on top of Pico CSS */
+/* Pelio's Library System - custom theme layered on top of Pico CSS */
 :root {
     --pico-font-size: 87.5% !important;   /* Pico scales text up on wide screens - keep it compact */
     --brand: #0d9488;

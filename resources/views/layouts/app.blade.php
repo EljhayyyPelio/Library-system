@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>@yield('title', 'Library System') · Library System</title>
+    <title>@yield('title', "Pelio's Library System") · Pelio's Library System</title>
     <link rel="stylesheet" href="{{ asset('css/pico.min.css') }}">
     <link rel="stylesheet" href="{{ asset('css/app.css') }}">
     <script>
@@ -19,7 +19,7 @@
             <ul>
                 <li>
                     <a href="{{ auth()->check() ? route('dashboard') : url('/') }}" class="brand">
-                        <span class="brand-logo">📚</span> Library System
+                        <span class="brand-logo">📚</span> Pelio's Library System
                     </a>
                 </li>
             </ul>
@@ -62,7 +62,7 @@
         @yield('content')
     </main>
 
-    <footer class="site">Library System · IT 373 · built with Laravel</footer>
+    <footer class="site">Pelio's Library System · IT 373 · built with Laravel</footer>
 
     <script>
         const toggle = document.getElementById('theme-toggle');
